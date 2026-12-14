@@ -16,6 +16,7 @@
     <string name="view_log">View log</string>
     <string name="help">Help</string>
     <string name="menu">Menu</string>
+    <string name="github">GitHub</string>
 
     <string name="private_dns_warning">Private DNS is set to a hostname, which can bypass TeddyGuard.</string>
     <string name="private_dns_open">Open settings</string>

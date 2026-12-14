@@ -30,6 +30,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -51,6 +52,7 @@ fun HomeScreen(
     onOpenLog: () -> Unit,
     onOpenMenu: () -> Unit,
     onOpenHelp: () -> Unit,
+    onOpenGitHub: () -> Unit,
     onOpenPrivateDns: () -> Unit,
 ) {
     val palette = TeddyTheme.palette
@@ -68,7 +70,11 @@ fun HomeScreen(
     }
 
     Column(modifier = Modifier.fillMaxSize()) {
-        HomeTopBar(onOpenHelp = onOpenHelp, onOpenMenu = onOpenMenu)
+        HomeTopBar(
+            onOpenHelp = onOpenHelp,
+            onOpenMenu = onOpenMenu,
+            onOpenGitHub = onOpenGitHub,
+        )
 
         BoxWithConstraints(modifier = Modifier.weight(1f).fillMaxWidth()) {
             val compact = maxHeight < 560.dp
@@ -154,6 +160,7 @@ fun HomeScreen(
 private fun HomeTopBar(
     onOpenHelp: () -> Unit,
     onOpenMenu: () -> Unit,
+    onOpenGitHub: () -> Unit,
 ) {
     val palette = TeddyTheme.palette
     Row(
@@ -171,6 +178,13 @@ private fun HomeTopBar(
             fontWeight = FontWeight.SemiBold,
         )
         Spacer(modifier = Modifier.weight(1f))
+        IconButton(onClick = onOpenGitHub) {
+            Icon(
+                painter = painterResource(R.drawable.ic_github),
+                contentDescription = stringResource(R.string.github),
+                tint = palette.text,
+            )
+        }
         IconButton(onClick = onOpenHelp) {
             Icon(
                 imageVector = Icons.Outlined.Info,

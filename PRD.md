@@ -10,7 +10,7 @@ through a third party.
 - **Package:** `com.karuhundeveloper.teddyguard`
 - **Minimum Android:** 8.0 (API 26)
 - **License:** GPL-3.0
-- **Status:** v1.0.0
+- **Status:** v1.0.1
 
 ## Problem
 

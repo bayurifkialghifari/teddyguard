@@ -75,7 +75,7 @@ the same certificate. See `.github/workflows/release.yml`.
 
 ### Version overrides
 
-The defaults in `app/build.gradle.kts` are `1.0.0` / `10000`. A release run can
+The defaults live in `app/build.gradle.kts` (currently `1.0.1` / `10001`). A release run can
 override them:
 
 ```bash

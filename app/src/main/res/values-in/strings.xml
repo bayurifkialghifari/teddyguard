@@ -16,6 +16,7 @@
     <string name="view_log">Lihat log</string>
     <string name="help">Bantuan</string>
     <string name="menu">Menu</string>
+    <string name="github">GitHub</string>
 
     <string name="private_dns_warning">Private DNS diatur ke hostname, sehingga bisa melewati TeddyGuard.</string>
     <string name="private_dns_open">Buka pengaturan</string>

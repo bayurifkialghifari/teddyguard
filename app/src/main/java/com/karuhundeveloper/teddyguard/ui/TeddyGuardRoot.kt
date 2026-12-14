@@ -1,6 +1,7 @@
 package com.karuhundeveloper.teddyguard.ui
 
 import android.content.Intent
+import android.net.Uri
 import android.os.Build
 import android.provider.Settings
 import androidx.activity.compose.BackHandler
@@ -44,6 +45,7 @@ private enum class RootScreen {
 }
 
 private const val ACTION_PRIVATE_DNS_SETTINGS = "android.settings.PRIVATE_DNS_SETTINGS"
+private const val REPO_URL = "https://github.com/bayurifkialghifari/teddyguard"
 
 @Composable
 fun TeddyGuardRoot(onToggle: (Boolean) -> Unit) {
@@ -117,6 +119,12 @@ fun TeddyGuardRoot(onToggle: (Boolean) -> Unit) {
         }
     }
 
+    val openGitHub: () -> Unit = {
+        runCatching {
+            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(REPO_URL)))
+        }
+    }
+
     val toggleExcluded: (String, Boolean) -> Unit = { packageName, enabled ->
         val updated = if (enabled) excluded + packageName else excluded - packageName
         excluded = updated
@@ -158,6 +166,7 @@ fun TeddyGuardRoot(onToggle: (Boolean) -> Unit) {
                     onOpenLog = { screen = RootScreen.Log },
                     onOpenMenu = { showMenu = true },
                     onOpenHelp = { showHelp = true },
+                    onOpenGitHub = openGitHub,
                     onOpenPrivateDns = openPrivateDns,
                 )
 

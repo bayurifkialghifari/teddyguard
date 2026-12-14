@@ -78,6 +78,10 @@ class TeddyGuardVpnService : VpnService() {
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         when (intent?.action) {
             ACTION_STOP -> {
+                // The service may be started only to deliver this action. Call
+                // startForeground first so startForegroundService() cannot time
+                // out; if it is already foreground this is a no-op update.
+                startForegroundCompat()
                 shutdown()
                 return START_NOT_STICKY
             }
@@ -359,7 +363,19 @@ class TeddyGuardVpnService : VpnService() {
         }
 
         fun stop(context: Context) {
-            context.stopService(Intent(context, TeddyGuardVpnService::class.java))
+            // Some OEM builds ignore stopService() while a VPN is active. Send
+            // the same explicit ACTION_STOP used by the notification, and keep
+            // stopService() as a fallback for background restrictions.
+            val stopIntent = Intent(context, TeddyGuardVpnService::class.java)
+                .setAction(ACTION_STOP)
+            val sent = runCatching {
+                ContextCompat.startForegroundService(context, stopIntent)
+            }.isSuccess
+            if (!sent) {
+                runCatching {
+                    context.stopService(Intent(context, TeddyGuardVpnService::class.java))
+                }
+            }
         }
 
         fun restart(context: Context) {

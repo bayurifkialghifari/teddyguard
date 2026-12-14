@@ -28,6 +28,7 @@ The release is signed; future versions install over it without uninstalling.
 ## Features
 
 - One-tap protection with a WARP-style home screen.
+- GitHub shortcut in the header.
 - Bundled block list with 90,755 domains (StevenBlack hosts).
 - DNS filtering through a local `VpnService`; only DNS traffic is routed.
 - DNS over HTTPS upstream resolution (Cloudflare, then Google as fallback).
