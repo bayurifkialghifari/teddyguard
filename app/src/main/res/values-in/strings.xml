@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TeddyGuard</string>
+    <string name="brand_tagline">PEMBLOKIR IKLAN DNS</string>
+
+    <string name="status_protected">Terlindungi</string>
+    <string name="status_off">Nonaktif</string>
+    <string name="status_connecting">Menyambungkan…</string>
+    <string name="desc_on">Kueri DNS kamu difilter. Iklan dan pelacak diblokir.</string>
+    <string name="desc_off">Aktifkan TeddyGuard untuk memblokir iklan dan pelacak di semua aplikasi.</string>
+    <string name="desc_connecting">Menyiapkan filter lokal…</string>
+
+    <string name="blocked_today">Diblokir hari ini</string>
+    <string name="queries_today">Kueri hari ini</string>
+    <string name="domains_count">%1$s domain</string>
+    <string name="view_log">Lihat log</string>
+    <string name="help">Bantuan</string>
+    <string name="menu">Menu</string>
+
+    <string name="private_dns_warning">Private DNS diatur ke hostname, sehingga bisa melewati TeddyGuard.</string>
+    <string name="private_dns_open">Buka pengaturan</string>
+
+    <string name="notification_title">TeddyGuard aktif</string>
+    <string name="notification_text">%1$s diblokir hari ini</string>
+    <string name="notification_stop">Matikan</string>
+    <string name="notification_channel_name">Status perlindungan</string>
+    <string name="notification_channel_desc">Menampilkan apakah TeddyGuard sedang memfilter kueri DNS.</string>
+    <string name="error_vpn_permission">Izin VPN dibutuhkan untuk memfilter DNS.</string>
+    <string name="error_vpn_start">Tidak bisa memulai VPN. Mungkin ada VPN lain yang aktif.</string>
+    <string name="error_vpn_revoked">VPN dimatikan oleh sistem.</string>
+    <string name="tile_on">Memfilter</string>
+    <string name="tile_off">Nonaktif</string>
+
+    <string name="log_title">Log aktivitas</string>
+    <string name="log_filter_blocked">Diblokir</string>
+    <string name="log_filter_allowed">Diizinkan</string>
+    <string name="log_filter_all">Semua</string>
+    <string name="log_empty_title">Belum ada apa-apa</string>
+    <string name="log_empty_desc">Kueri DNS akan muncul di sini saat TeddyGuard aktif.</string>
+    <string name="log_allow">Izinkan</string>
+    <string name="log_allowed_message">%1$s diizinkan</string>
+    <string name="log_clear">Hapus log</string>
+    <string name="log_clear_title">Hapus log aktivitas?</string>
+    <string name="log_clear_message">Semua entri di log akan dihapus.</string>
+    <string name="log_clear_confirm">Hapus</string>
+    <string name="log_footer">Log hanya tersimpan di perangkat ini dan hilang saat TeddyGuard berhenti.</string>
+    <string name="cancel">Batal</string>
+    <string name="back">Kembali</string>
+
+    <string name="menu_activity_log">Log aktivitas</string>
+    <string name="menu_excluded_apps">Aplikasi dikecualikan</string>
+    <string name="menu_allowed_domains">Domain diizinkan</string>
+    <string name="menu_update_filters">Perbarui filter</string>
+    <string name="menu_about">Cara kerja</string>
+    <string name="filters_updated">Filter diperbarui %1$s</string>
+    <string name="filters_bundled">Memakai filter bawaan</string>
+    <string name="updating_filters">Memperbarui filter…</string>
+    <string name="update_success">%1$s domain dimuat</string>
+    <string name="update_failed">Gagal memperbarui filter. Cek koneksi.</string>
+
+    <string name="excluded_title">Aplikasi dikecualikan</string>
+    <string name="excluded_desc">Trafik dari aplikasi ini melewati TeddyGuard. Berguna untuk aplikasi bank yang menolak VPN.</string>
+    <string name="excluded_search">Cari aplikasi</string>
+    <string name="excluded_empty">Tidak ada aplikasi.</string>
+    <string name="excluded_restarting">Menyalakan ulang TeddyGuard untuk menerapkan perubahan…</string>
+
+    <string name="allowed_title">Domain diizinkan</string>
+    <string name="allowed_desc">Domain ini tidak pernah diblokir.</string>
+    <string name="allowed_empty">Belum ada domain yang diizinkan. Tap Izinkan pada entri yang diblokir di log aktivitas.</string>
+    <string name="allowed_add_hint">Tambah domain</string>
+    <string name="add">Tambah</string>
+    <string name="remove">Hapus</string>
+    <string name="invalid_domain">Masukkan domain yang valid</string>
+
+    <string name="about_title">Cara kerja TeddyGuard</string>
+    <string name="about_body">TeddyGuard menjalankan filter DNS lokal. Saat sebuah aplikasi mencari domain iklan atau pelacak yang dikenal, TeddyGuard menjawab secara lokal tanpa meneruskan permintaan. Permintaan lainnya diselesaikan lewat DNS over HTTPS.\n\nTeddyGuard memblokir banyak banner, pelacak, dan domain iklan di dalam aplikasi.</string>
+    <string name="about_limits_title">Yang tidak bisa diblokir</string>
+    <string name="about_limits_body">Iklan yang dikirim dari domain yang sama dengan kontennya, seperti YouTube, Spotify, dan hasil sponsor Google Search, tidak terpengaruh.</string>
+    <string name="about_privacy">Log aktivitas dan pengaturan hanya tersimpan di perangkat ini. Tanpa akun, tanpa analytics.</string>
+</resources>

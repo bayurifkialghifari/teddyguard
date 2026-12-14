@@ -1,0 +1,36 @@
+TeddyGuard
+Copyright (C) 2026 Karuhun Developer
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+Third-party components
+======================
+
+StevenBlack/hosts
+-----------------
+The bundled block list in app/src/main/assets/blocklist.txt is derived from
+https://github.com/StevenBlack/hosts, which is distributed under the MIT
+License. Only blocked hostnames are retained; the hosts-file syntax and
+comments are removed. The upstream project combines lists from several
+maintainers; see its repository for the full attribution list.
+
+AndroidX, Jetpack Compose, Material Components
+----------------------------------------------
+Copyright The Android Open Source Project.
+Licensed under the Apache License, Version 2.0.
+
+OkHttp
+------
+Copyright Square, Inc.
+Licensed under the Apache License, Version 2.0.
+
+Kotlin and kotlinx.coroutines
+-----------------------------
+Copyright JetBrains s.r.o.
+Licensed under the Apache License, Version 2.0.
+
+The full text of the Apache License 2.0 is available at
+https://www.apache.org/licenses/LICENSE-2.0

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TeddyGuard</string>
+    <string name="brand_tagline">DNS AD BLOCKER</string>
+
+    <string name="status_protected">Protected</string>
+    <string name="status_off">Off</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="desc_on">Your DNS queries are filtered. Ads and trackers are blocked.</string>
+    <string name="desc_off">Turn on TeddyGuard to block ads and trackers across your apps.</string>
+    <string name="desc_connecting">Setting up the local filter…</string>
+
+    <string name="blocked_today">Blocked today</string>
+    <string name="queries_today">Queries today</string>
+    <string name="domains_count">%1$s domains</string>
+    <string name="view_log">View log</string>
+    <string name="help">Help</string>
+    <string name="menu">Menu</string>
+
+    <string name="private_dns_warning">Private DNS is set to a hostname, which can bypass TeddyGuard.</string>
+    <string name="private_dns_open">Open settings</string>
+
+    <string name="notification_title">TeddyGuard is on</string>
+    <string name="notification_text">%1$s blocked today</string>
+    <string name="notification_stop">Turn off</string>
+    <string name="notification_channel_name">Protection status</string>
+    <string name="notification_channel_desc">Shows whether TeddyGuard is filtering DNS requests.</string>
+    <string name="error_vpn_permission">VPN permission is required to filter DNS.</string>
+    <string name="error_vpn_start">Could not start the VPN. Another VPN may be active.</string>
+    <string name="error_vpn_revoked">The VPN was turned off by the system.</string>
+    <string name="tile_on">Filtering</string>
+    <string name="tile_off">Off</string>
+
+    <string name="log_title">Activity log</string>
+    <string name="log_filter_blocked">Blocked</string>
+    <string name="log_filter_allowed">Allowed</string>
+    <string name="log_filter_all">All</string>
+    <string name="log_empty_title">Nothing here yet</string>
+    <string name="log_empty_desc">DNS requests will appear here while TeddyGuard is running.</string>
+    <string name="log_allow">Allow</string>
+    <string name="log_allowed_message">Allowed %1$s</string>
+    <string name="log_clear">Clear log</string>
+    <string name="log_clear_title">Clear activity log?</string>
+    <string name="log_clear_message">This removes every entry shown in the log.</string>
+    <string name="log_clear_confirm">Clear</string>
+    <string name="log_footer">The log stays on this device and is cleared when TeddyGuard stops.</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+
+    <string name="menu_activity_log">Activity log</string>
+    <string name="menu_excluded_apps">Excluded apps</string>
+    <string name="menu_allowed_domains">Allowed domains</string>
+    <string name="menu_update_filters">Update filters</string>
+    <string name="menu_about">How it works</string>
+    <string name="filters_updated">Filters updated %1$s</string>
+    <string name="filters_bundled">Using bundled filters</string>
+    <string name="updating_filters">Updating filters…</string>
+    <string name="update_success">%1$s domains loaded</string>
+    <string name="update_failed">Could not update filters. Check your connection.</string>
+
+    <string name="excluded_title">Excluded apps</string>
+    <string name="excluded_desc">Traffic from these apps bypasses TeddyGuard. Useful for banking apps that block VPNs.</string>
+    <string name="excluded_search">Search apps</string>
+    <string name="excluded_empty">No apps found.</string>
+    <string name="excluded_restarting">Restarting TeddyGuard to apply changes…</string>
+
+    <string name="allowed_title">Allowed domains</string>
+    <string name="allowed_desc">These domains are never blocked.</string>
+    <string name="allowed_empty">No allowed domains yet. Tap Allow on a blocked entry in the activity log.</string>
+    <string name="allowed_add_hint">Add a domain</string>
+    <string name="add">Add</string>
+    <string name="remove">Remove</string>
+    <string name="invalid_domain">Enter a valid domain</string>
+
+    <string name="about_title">How TeddyGuard works</string>
+    <string name="about_body">TeddyGuard runs a local DNS filter. When an app looks up a known ad or tracker domain, TeddyGuard answers locally instead of forwarding the request. Everything else is resolved through DNS over HTTPS.\n\nIt blocks many banners, trackers, and in-app ad domains.</string>
+    <string name="about_limits_title">What it cannot block</string>
+    <string name="about_limits_body">Ads served from the same domain as the content, such as YouTube, Spotify, and sponsored Google Search results, are not affected.</string>
+    <string name="about_privacy">The activity log and settings stay on this device. No account, no analytics.</string>
+</resources>
