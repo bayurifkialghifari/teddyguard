@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="9 11 90 90" role="img" aria-labelledby="title desc">
+  <title id="title">TeddyGuard</title>
+  <desc id="desc">An orange bear shield with a cream muzzle, dark eyes and nose, and a small smile.</desc>
+
+  <!-- Ears -->
+  <circle cx="36" cy="29" r="10" fill="#ED6A1E" />
+  <circle cx="72" cy="29" r="10" fill="#ED6A1E" />
+
+  <!-- Shield -->
+  <path d="M20 24 L88 24 L88 53 C88 72 74 86 54 93 C34 86 20 72 20 53 Z" fill="#ED6A1E" />
+
+  <!-- Muzzle -->
+  <ellipse cx="54" cy="60" rx="14" ry="11" fill="#FFF3E4" />
+
+  <!-- Eyes and nose -->
+  <circle cx="43" cy="45" r="3.2" fill="#2A1A12" />
+  <circle cx="65" cy="45" r="3.2" fill="#2A1A12" />
+  <ellipse cx="54" cy="58" rx="4.5" ry="4" fill="#2A1A12" />
+
+  <!-- Smile -->
+  <path d="M50 68 Q54 73 58 68" fill="none" stroke="#ED6A1E" stroke-width="2.4" stroke-linecap="round" />
+</svg>

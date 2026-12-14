@@ -197,6 +197,11 @@ and domain/allowlist matching:
 - [CHANGELOG.md](CHANGELOG.md) — release history
 - [AGENTS.md](AGENTS.md) — guidance for coding agents and contributors
 
+## Brand
+
+- [Logo, SVG](docs/logo/teddyguard.svg) — 512 × 512, transparent
+- [Logo, PNG](docs/logo/teddyguard-512.png) — 512 × 512, transparent
+
 ## License
 
 TeddyGuard is licensed under the GNU General Public License v3.0. See
